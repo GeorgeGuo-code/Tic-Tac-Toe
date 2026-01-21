@@ -1,0 +1,41 @@
+#player1{
+  display: inline-flex;
+  flex-direction: column;
+  margin: auto;
+  width: 200px;
+  color: red;
+}
+
+
+
+#player2{
+  display: inline-flex;
+  flex-direction: column;
+  margin: auto;
+  width: 200px;
+  color:blue;
+}
+
+#one{
+  border: 2px solid black;
+  display: inline-block;
+  width: 100px;
+  height: 100px;
+  color: white;
+}
+
+#two{
+  border: 2px solid black;
+  display: inline-block;
+  width: 100px;
+  height: 100px;
+  color: white;
+}
+
+#three{
+  border: 2px solid black;
+  display: inline-block;
+  width: 100px;
+  height: 100px;
+  color: white;
+}
